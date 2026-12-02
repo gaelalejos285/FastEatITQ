@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:padding="24dp">
+
+    <!-- Título y Bienvenida -->
+    <TextView
+        android:id="@+id/tvHubTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Cafetería ITQ"
+        android:textColor="#FF6F00"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:id="@+id/tvHubSubtitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="¿Qué deseas gestionar hoy?"
+        android:textColor="#424242"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvHubTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="12dp" />
+
+    <!-- Botón Ver Pedidos Activos -->
+    <Button
+        android:id="@+id/btnIrPedidos"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:text="Ordenes"
+        android:backgroundTint="#FF6F00"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/tvHubSubtitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="60dp" />
+
+    <!-- Botón Gestionar Menú y Stock -->
+    <Button
+        android:id="@+id/btnIrMenu"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:text="Gestionar Menú y Stock"
+        android:backgroundTint="#212121"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/btnIrPedidos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
+    <!-- Switch Habilitar Rango GPS -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/btnIrMenu"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <Switch
+            android:id="@+id/switchRadarGPS"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Habilitar rango para pedidos"
+            android:textColor="#212121"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:padding="16dp" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Botón Cerrar Sesión / Regresar -->
+    <Button
+        android:id="@+id/btnCerrarSesionCafeteria"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:text="Cerrar Sesión"
+        android:backgroundTint="#E0E0E0"
+        android:textColor="#212121"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="24dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
