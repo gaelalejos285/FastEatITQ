@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- PERMISOS DE RED Y CONEXIÓN A INTERNET (Indispensable para Firebase) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.FastEatITQ"
+        tools:targetApi="31">
+
+        <!-- Pantalla de Seguimiento de Pedido -->
+        <activity
+            android:name=".SeguimientoActivity"
+            android:exported="false" />
+
+        <!-- Pantalla de Alumno -->
+        <activity
+            android:name=".AlumnoActivity"
+            android:exported="false" />
+
+        <!-- Pantalla de Cafetería -->
+        <activity
+            android:name=".CafeteriaActivity"
+            android:exported="false" />
+
+        <!-- Panel Principal de Cafetería (Hub) -->
+        <activity
+            android:name=".CafeteriaHubActivity"
+            android:exported="false" />
+
+        <!-- Administración de Menú y Stock -->
+        <activity
+            android:name=".CafeteriaMenuAdminActivity"
+            android:exported="false" />
+
+        <!-- Pantalla de Corte de Caja y Ventas -->
+        <activity
+            android:name=".CorteCajaActivity"
+            android:exported="false" />
+
+        <!-- Pantalla Principal de Inicio -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>

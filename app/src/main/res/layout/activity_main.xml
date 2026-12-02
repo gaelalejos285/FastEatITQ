@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F9FA"
+    android:padding="24dp">
+
+    <!-- Título Principal FastEat ITQ -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CAFETERIA ITQ"
+        android:textColor="#FF6F00"
+        android:textSize="46sp"
+        android:textStyle="bold"
+        android:shadowColor="#000000"
+        android:shadowDx="6"
+        android:shadowDy="3"
+        android:shadowRadius="4"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="100dp" />
+
+    <TextView
+        android:id="@+id/tvSubtitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pedidos anticipados"
+        android:textColor="#424242"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp" />
+
+    <!-- Campo Nombre del Alumno -->
+    <EditText
+        android:id="@+id/etNombreAlumno"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Nombre completo del estudiante"
+        android:inputType="textPersonName"
+        android:autofillHints="name"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:minHeight="48dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <!-- Campo Correo Institucional -->
+    <EditText
+        android:id="@+id/etCorreoAlumno"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Correo Institucional"
+        android:inputType="textEmailAddress"
+        android:autofillHints="emailAddress"
+        android:textColor="#000000"
+        android:textColorHint="#757575"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:minHeight="48dp"
+        app:layout_constraintTop_toBottomOf="@id/etNombreAlumno"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp"/>
+
+    <!-- Botón para Alumno -->
+    <Button
+        android:id="@+id/btnEntrarAlumno"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:text="Ingresar como Alumno"
+        android:backgroundTint="#FF6F00"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/etCorreoAlumno"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp" />
+
+    <!-- Botón para Cafetería -->
+    <Button
+        android:id="@+id/btnEntrarCafeteria"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:text="Ingresar como Cafetería"
+        android:backgroundTint="#212121"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/btnEntrarAlumno"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="16dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

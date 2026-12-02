@@ -1,0 +1,6 @@
+- `[ ]` Crear `activity_seguimiento.xml` y `SeguimientoActivity.java`
+- `[ ]` Actualizar `AlumnoActivity.java` para abrir `SeguimientoActivity` al enviar el pedido
+- `[ ]` Crear `item_pedido_cafeteria.xml` y `PedidoAdapter.java` para la vista de la cafetería
+- `[ ]` Actualizar `activity_cafeteria.xml` y `CafeteriaActivity.java` para gestionar estatus de pedidos
+- `[ ]` Registrar `SeguimientoActivity` en `AndroidManifest.xml`
+- `[ ]` Verificar compilación y funcionamiento en tiempo real
