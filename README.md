@@ -33,15 +33,9 @@
 
 ## 3. Demostración Visual
 
-<p align="center">
-  <img src="screenshots/1_inicio.png" width="220" alt="Pantalla de Inicio"/>
-  <img src="screenshots/2_menu_alumno.png" width="220" alt="Menú Alumno"/>
-  <img src="screenshots/3_panel_cafeteria.png" width="220" alt="Panel Cafetería"/>
-  <img src="screenshots/4_corte_caja.png" width="220" alt="Corte de Caja"/>
-</p>
-
 | Pantalla de Inicio | Menú de Alumnos | Panel de Cafetería | Corte de Caja |
 | :---: | :---: | :---: | :---: |
+| ![Pantalla de Inicio](./screenshots/1_inicio.png) | ![Menú de Alumnos](./screenshots/2_menu_alumno.png) | ![Panel de Cafetería](./screenshots/3_panel_cafeteria.png) | ![Corte de Caja](./screenshots/4_corte_caja.png) |
 | Bienvenida e ingreso de estudiantes y personal. | Consulta de platillos, selección e itinerario. | Gestión de pedidos activos y radar GPS. | Reporte acumulado de ventas y productos. |
 
 ---
