@@ -33,11 +33,16 @@
 
 ## 3. Demostración Visual
 
-*(Aquí puedes insertar capturas de pantalla de tu aplicación ejecutándose en el emulador AVD o teléfono físico)*
-- Pantalla de Inicio (Login Alumno / Cafetería)
-- Menú del Alumno y Selección de Platillos
-- Panel de Control de la Cafetería y Calculadora de Cambio
-- Pantalla de Seguimiento en Tiempo Real
+<p align="center">
+  <img src="screenshots/1_inicio.png" width="220" alt="Pantalla de Inicio"/>
+  <img src="screenshots/2_menu_alumno.png" width="220" alt="Menú Alumno"/>
+  <img src="screenshots/3_panel_cafeteria.png" width="220" alt="Panel Cafetería"/>
+  <img src="screenshots/4_corte_caja.png" width="220" alt="Corte de Caja"/>
+</p>
+
+| Pantalla de Inicio | Menú de Alumnos | Panel de Cafetería | Corte de Caja |
+| :---: | :---: | :---: | :---: |
+| Bienvenida e ingreso de estudiantes y personal. | Consulta de platillos, selección e itinerario. | Gestión de pedidos activos y radar GPS. | Reporte acumulado de ventas y productos. |
 
 ---
 
