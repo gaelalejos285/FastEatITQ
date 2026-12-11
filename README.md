@@ -45,6 +45,12 @@
 ### 💰 Corte de Caja y Reporte de Ventas
 ![Corte de Caja](screenshots/4_corte_caja.png)
 
+### ⏳ Seguimiento del Pedido en Tiempo Real (Alumno)
+![Seguimiento del Pedido Alumno](screenshots/5_pedido_alumno.png)
+
+### 📋 Recepción de Pedidos y Calculadora de Cambio (Cafetería)
+![Orden Recibida en Cafetería](screenshots/6_pedido_cafeteria.png)
+
 ---
 
 ## 4. Instrucciones de Compilación y Ejecución
