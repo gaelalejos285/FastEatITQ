@@ -33,23 +33,20 @@
 
 ## 3. Demostración Visual
 
-### 📱 Pantalla de Inicio (Login Alumno / Cafetería)
+### Pantalla de Inicio (Login Alumno / Cafetería)
 ![Pantalla de Inicio](screenshots/1_inicio.png)
 
-### 🍱 Menú de Alumnos y Selección de Platillos
+### Menú de Alumnos y Selección de Platillos
 ![Menú de Alumnos](screenshots/2_menu_alumno.png)
 
-### ⚙️ Panel de Control de la Cafetería
+### Panel de Control de la Cafetería
 ![Panel de Cafetería](screenshots/3_panel_cafeteria.png)
 
-### 💰 Corte de Caja y Reporte de Ventas
+### Recepción de Pedidos y Calculadora de Cambio (Cafetería)
+![Órdenes en Cafetería](screenshots/5_ordenes_cafeteria.png)
+
+### Corte de Caja y Reporte de Ventas
 ![Corte de Caja](screenshots/4_corte_caja.png)
-
-### ⏳ Seguimiento del Pedido en Tiempo Real (Alumno)
-![Seguimiento del Pedido Alumno](screenshots/5_pedido_alumno.png)
-
-### 📋 Recepción de Pedidos y Calculadora de Cambio (Cafetería)
-![Orden Recibida en Cafetería](screenshots/6_pedido_cafeteria.png)
 
 ---
 
