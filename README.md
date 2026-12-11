@@ -33,10 +33,17 @@
 
 ## 3. Demostración Visual
 
-| Pantalla de Inicio | Menú de Alumnos | Panel de Cafetería | Corte de Caja |
-| :---: | :---: | :---: | :---: |
-| <img src="https://raw.githubusercontent.com/gaelalejos285/FastEatITQ/master/screenshots/1_inicio.png" width="220" alt="Pantalla de Inicio"/> | <img src="https://raw.githubusercontent.com/gaelalejos285/FastEatITQ/master/screenshots/2_menu_alumno.png" width="220" alt="Menú de Alumnos"/> | <img src="https://raw.githubusercontent.com/gaelalejos285/FastEatITQ/master/screenshots/3_panel_cafeteria.png" width="220" alt="Panel de Cafetería"/> | <img src="https://raw.githubusercontent.com/gaelalejos285/FastEatITQ/master/screenshots/4_corte_caja.png" width="220" alt="Corte de Caja"/> |
-| Bienvenida e ingreso de estudiantes y personal. | Consulta de platillos, selección e itinerario. | Gestión de pedidos activos y radar GPS. | Reporte acumulado de ventas y productos. |
+### 📱 Pantalla de Inicio (Login Alumno / Cafetería)
+![Pantalla de Inicio](screenshots/1_inicio.png)
+
+### 🍱 Menú de Alumnos y Selección de Platillos
+![Menú de Alumnos](screenshots/2_menu_alumno.png)
+
+### ⚙️ Panel de Control de la Cafetería
+![Panel de Cafetería](screenshots/3_panel_cafeteria.png)
+
+### 💰 Corte de Caja y Reporte de Ventas
+![Corte de Caja](screenshots/4_corte_caja.png)
 
 ---
 
